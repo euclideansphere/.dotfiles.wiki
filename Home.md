@@ -1,19 +1,14 @@
+GPU
+`Driver Version: 396.24`
+
+i3
 ```
-Sat Jun 16 08:05:43 2018       
-+-----------------------------------------------------------------------------+
-| NVIDIA-SMI 396.24                 Driver Version: 396.24                    |
-|-------------------------------+----------------------+----------------------+
-| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
-| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
-|===============================+======================+======================|
-|   0  Quadro K610M        Off  | 00000000:01:00.0  On |                  N/A |
-| N/A   30C    P8    N/A /  N/A |    137MiB /   980MiB |     10%      Default |
-+-------------------------------+----------------------+----------------------+
-                                                                               
-+-----------------------------------------------------------------------------+
-| Processes:                                                       GPU Memory |
-|  GPU       PID   Type   Process name                             Usage      |
-|=============================================================================|
-|    0                    Not Supported                                       |
-+-----------------------------------------------------------------------------+
+# amixer sound control
+bindsym XF86AudioRaiseVolume exec --no-startup-id amixer set Master 3%+ # raise volume
+bindsym XF86AudioLowerVolume exec --no-startup-id amixer set Master 3%- # lower volume
+bindsym XF86AudioMute exec --no-startup-id amixer -D pulse set Master toggle # mute
+
+# brightness
+bindsym XF86MonBrightnessUp exec xbacklight -inc 10 # increase screen brightness
+bindsym XF86MonBrightnessDown exec xbacklight -dec 10 # decrease screen brightness
 ```
